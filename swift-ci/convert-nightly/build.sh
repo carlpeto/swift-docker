@@ -1,0 +1,1 @@
+vessel build --arch arm64 --file ~/Code/swift-docker/swift-ci/convert-nightly/Dockerfile --build-arg source_build_image=docker.apple.com/apple-swift/swift:noble . -t docker.apple.com/swift-6.2-buildable:latest
